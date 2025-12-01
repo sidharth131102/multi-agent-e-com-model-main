@@ -1,0 +1,6 @@
+pandas
+matplotlib
+serpapi
+scikit-learn
+streamlit
+requests
